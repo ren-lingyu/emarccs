@@ -148,16 +148,16 @@
         "personal-nixpkgs": "personal-nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1795090709,
-        "narHash": "sha256-7kzpsJ/uEfNPYxHeUjxwepJOzqtD6kojGe1C2/x/KT4=",
-        "ref": "refs/tags/v0.8.0",
-        "rev": "d0f521688dac15ca1cbdf64f54f114d7ca9fbca4",
+        "lastModified": 1795550306,
+        "narHash": "sha256-L+hhvq+Q/c1c1Dr+hjIX1lZm5QjzABYarpFXtqkK5s0=",
+        "ref": "refs/heads/main",
+        "rev": "f36e5c3d807e6ff9064bd5cc4d6f00bb901ec7a4",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/ren-lingyu/org-texmacs.git"
       },
       "original": {
-        "ref": "refs/tags/v0.8.0",
+        "ref": "refs/heads/main",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/ren-lingyu/org-texmacs.git"

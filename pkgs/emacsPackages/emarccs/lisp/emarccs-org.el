@@ -147,7 +147,10 @@
    ("C-c c" . org-gtd-organize)
    :map
    org-agenda-mode-map
-   ("C-c ." . org-gtd-agenda-transient)))
+   ("C-c ." . org-gtd-agenda-transient))
+  :config
+  (with-eval-after-load 'org-gtd-id
+    (advice-add 'org-gtd-id--generate :override #'org-id-new)))
 
 (provide 'emarccs-org)
 

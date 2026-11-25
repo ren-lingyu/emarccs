@@ -75,7 +75,13 @@
    #'org-texmacs-format-headline-default-function)
   (org-texmacs-cite-export-processor '(texmacs-native "plain" nil))
   (org-texmacs-typed-references t)
-  (org-texmacs-document-style '("generic" "smart-ref" "emarccs-math"))
+  (org-texmacs-document-style
+   '("tmarticle"
+     "smart-ref"
+     "number-europe"
+     "number-long-article"
+     "compact-list"
+     "emarccs-math"))
   (org-texmacs-document-initial
    '(("page-type" . "a4")
      ("page-width-margin" . "false")

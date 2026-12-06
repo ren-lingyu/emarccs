@@ -3,10 +3,10 @@
     "csl-locales": {
       "flake": false,
       "locked": {
-        "lastModified": 1794987725,
-        "narHash": "sha256-sNHk9g7U8adc7oWkdZNUQe6LGnQq9KJLmjqEUc8NvrA=",
+        "lastModified": 1796376083,
+        "narHash": "sha256-ebkyIGEUdd35USVBXqnbw4KKAbqs4qHJb7poQHQKOTw=",
         "ref": "refs/heads/master",
-        "rev": "21a175a1d84cc1792dd73f5a627de004fba5b207",
+        "rev": "1d8cae8dcf374f0afc637d4b2085ccba99efde97",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/citation-style-language/locales.git"
@@ -20,10 +20,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795371335,
-        "narHash": "sha256-oa2P5WZer1A4wuhatl92JyHHEjrrOdIyuvTuI5LUi9Q=",
+        "lastModified": 1796122893,
+        "narHash": "sha256-yWdn0ZJynCd2MH6Phnh4CBRNBgvkEQt07eGAvPh0yQ8=",
         "ref": "refs/heads/nixpkgs-unstable",
-        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
+        "rev": "0239e8531fa85b5e6c75eb4bac462c20a9aae230",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
@@ -280,10 +280,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1794600327,
-        "narHash": "sha256-rqyITRkPda/bsnCURoT9i+r5YeiA38UXRpkTuwnjNPw=",
+        "lastModified": 1796397222,
+        "narHash": "sha256-BBXMIQbk69Qj2/suu9uhYnesir7ul8o3RG5IoTQTzBk=",
         "ref": "refs/heads/main",
-        "rev": "6ab46798ab901e550e0c2840ae489918a3d06df9",
+        "rev": "66b23efc223ef9a78a38f653d1f82b300e49250a",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/ren-lingyu/nixpkgs.git"

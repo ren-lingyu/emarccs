@@ -142,7 +142,6 @@ Edit the opening name to update its closing mirror, then jump to the body."
      (forward-line -2))))
 
 (use-package laas
-  :no-require t
   :init
   (setq laas-basic-snippets nil)
   (setq laas-subscript-snippets nil)

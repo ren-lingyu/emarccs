@@ -105,6 +105,7 @@
   :hook (org-mode . org-include-inline-mode))
 
 (use-package org-agenda
+  :demand t
   :after org
   :bind (("C-c a" . org-agenda))
   :custom
@@ -131,6 +132,7 @@
   (setq org-edna-use-inheritance t))
 
 (use-package org-gtd
+  :demand t
   :after (org org-edna)
   :init
   (setq org-gtd-update-ack "4.0.0")

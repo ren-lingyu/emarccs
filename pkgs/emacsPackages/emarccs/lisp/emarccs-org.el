@@ -94,16 +94,6 @@
   (org-texmacs-pdf-file-links-as-absolute nil)
   (org-texmacs-link-org-files-as-pdf t))
 
-;; 嵌入
-(use-package org-transclusion
-  :after org
-  :hook (org-mode . org-transclusion-mode))
-
-(use-package org-include-inline
-  :disabled
-  :after org
-  :hook (org-mode . org-include-inline-mode))
-
 (use-package org-agenda
   :demand t
   :after org
@@ -124,7 +114,6 @@
       (todo
        "NEXT" ((org-agenda-overriding-header "Next actions")))))))
 
-;; GTD
 (use-package org-edna
   :after org
   :config

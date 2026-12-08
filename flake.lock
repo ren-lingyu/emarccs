@@ -148,10 +148,10 @@
         "personal-nixpkgs": "personal-nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1795550306,
-        "narHash": "sha256-L+hhvq+Q/c1c1Dr+hjIX1lZm5QjzABYarpFXtqkK5s0=",
+        "lastModified": 1796751824,
+        "narHash": "sha256-rY9bRzFLWoIlmu7Xu37Wc0YUYlByZN2u4nJ0rkyrPdc=",
         "ref": "refs/heads/main",
-        "rev": "f36e5c3d807e6ff9064bd5cc4d6f00bb901ec7a4",
+        "rev": "9cc030e344c1b4d44ade0f6ca482751da951e946",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/ren-lingyu/org-texmacs.git"
@@ -258,10 +258,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1794600327,
-        "narHash": "sha256-rqyITRkPda/bsnCURoT9i+r5YeiA38UXRpkTuwnjNPw=",
+        "lastModified": 1796397222,
+        "narHash": "sha256-BBXMIQbk69Qj2/suu9uhYnesir7ul8o3RG5IoTQTzBk=",
         "ref": "refs/heads/main",
-        "rev": "6ab46798ab901e550e0c2840ae489918a3d06df9",
+        "rev": "66b23efc223ef9a78a38f653d1f82b300e49250a",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/ren-lingyu/nixpkgs.git"

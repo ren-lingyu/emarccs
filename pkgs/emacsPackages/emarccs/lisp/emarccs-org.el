@@ -16,6 +16,8 @@
   (setq org-startup-truncated nil)
   (setq org-startup-folded nil)
   (setq org-hide-leading-stars nil)
+  (setq org-use-sub-superscripts nil)
+  (setq org-export-with-sub-superscripts nil)
   (setq org-latex-default-packages-alist nil) ; 确保默认包列表为空
   (setq org-latex-packages-alist nil) ; 确保包列表为空
   (setq org-cite-export-processors

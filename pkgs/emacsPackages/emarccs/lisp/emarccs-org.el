@@ -137,6 +137,7 @@
      (wait . "WAIT")
      (done . "DONE")
      (canceled . "CNCL")))
+  (org-gtd-save-after-organize t)
   :bind
   (("C-c d" . org-gtd-command-center)
    :map

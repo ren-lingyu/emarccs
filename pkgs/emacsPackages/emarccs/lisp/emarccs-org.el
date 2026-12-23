@@ -78,12 +78,14 @@
   (org-texmacs-cite-export-processor '(texmacs-native "plain" nil))
   (org-texmacs-typed-references t)
   (org-texmacs-document-style
-   '("tmarticle"
+   '("course"
      "smart-ref"
      "number-europe"
      "number-long-article"
      "compact-list"
-     "emarccs-math"))
+     "emarccs-math"
+     "edu-compact"
+     "page-numbers"))
   (org-texmacs-document-initial
    '(("page-type" . "a4")
      ("page-width-margin" . "false")
@@ -92,7 +94,25 @@
      ("page-even" . "12.7mm")
      ("page-right" . "12.7mm")
      ("page-top" . "12.7mm")
-     ("page-bot" . "12.7mm")))
+     ("page-bot" . "12.7mm")
+     ("page-foot-sep" . "4mm")
+     ("par-sep" . "0.1fn")
+     ("par-par-sep" . "0.25fn")
+     ("padding-above" . "0.125fn")
+     ("padding-below" . "0.125fn")
+     ("large-padding-above" . "0.25fn")
+     ("large-padding-below" . "0.25fn")
+     ("skip-by-text" macro "true")
+     ("section-title" macro "name"
+      (sectional-normal-bold
+       (concat
+        (vspace* "0.5fn") (large (arg "name")) (vspace "0.1667fn"))))
+     ("subsection-title" macro "name"
+      (sectional-normal-bold
+       (concat (vspace* "0.375fn") (arg "name") (vspace "0.125fn"))))
+     ("subsubsection-title" macro "name"
+      (sectional-normal-bold
+       (concat (vspace* "0.25fn") (arg "name"))))))
   (org-texmacs-pdf-file-links-as-absolute nil)
   (org-texmacs-link-org-files-as-pdf t))
 
